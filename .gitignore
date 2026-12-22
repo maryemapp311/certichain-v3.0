@@ -5,3 +5,6 @@ __pycache__/
 .terraform/
 *.tfstate*
 .env
+
+# Archives Docker
+rapports/*.tar
